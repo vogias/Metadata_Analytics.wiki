@@ -65,8 +65,14 @@ Input parameters:
 
 For filesystem based analysis:
 
-analytics.input.data=analytics.input.FSInput
+>analytics.input.data
+This parameter is used to define the class that handles the various inputs.The possible values are:
+* analytics.input.FSInput
+* analytics.input.OAITargetInput
 
-analytics.mdstore.path=C:\\Users\\vogias\\Desktop\\COSMOS\\
+>analytics.mdstore.path
+This parameter is used only for filesystem input and it defines the path where the metadata are located
 
-repositories.analyze=*
+_**Tip**_ : for Windows use \\ instead of \
+
+>repositories.analyze=*
