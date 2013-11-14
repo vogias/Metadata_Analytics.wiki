@@ -133,3 +133,12 @@ This property is used to toggle on/off federation based analysis.The possible va
 * true
 * false
 
+## Run it
+
+Depending on the operating system of your machine open cmd (for Windows) a bash command program(for linux),change to directory where Metadata_Analytics.jar is located and enter the following:
+
+> java -jar Metadata_Analytics.jar
+
+**_Tip_**: For large numbers of XML files on the command above you should add the argument Xmx and define the maximum size of heap size that should be used by the java virtual machine like this:
+> java -Xmx4096m -jar Metadata_Analytics.jar
+***
