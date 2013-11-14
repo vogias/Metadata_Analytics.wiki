@@ -20,4 +20,14 @@ It can analyze records residing either on **filesystem** or through **oai-pmh** 
 
 The analysis results are stored in CSV formatted files residing in a folder located at the path where the metadata analytics jar is located named **Analysis_Results** .
 
+For filesystem located XML records analysis there is a specific folder structure followed:
+Folder
+
+  |-->Repository1
+
+  |-->Repository2
+
+
+   
+     
 
