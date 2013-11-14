@@ -18,4 +18,6 @@ Download the most current implementation from [here](https://pithos.okeanos.grne
 Metadata_Analytics can be used for statistical analysis over XML records.
 It can analyze records residing either on **filesystem** or through **oai-pmh** target.It is schema indepedent, meaning that it can analyze all kinds of metadata in XML format.
 
+The analysis results are stored in CSV formatted files residing in a folder located at the path where the metadata analytics jar is located named **Analysis_Results** .
+
 
