@@ -22,11 +22,11 @@ The analysis results are stored in CSV formatted files residing in a folder loca
 
 For filesystem located XML records analysis there is a specific folder structure followed:
 
-Folder
+Federation Folder
 
-  |-->Repository1
+     |-->Repository1
 
-  |-->Repository2
+     |-->Repository2
 
 
    
