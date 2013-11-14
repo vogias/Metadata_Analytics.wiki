@@ -96,3 +96,8 @@ Possible values are the following:
 * initializers.FSInitializer(for FS based analysis)
 * initializers.OAIInitializer(for OAI-PMH based analysis)
 
+>analytics.repositories.list
+
+This property is used only for OAI-PMH based analysis, and it contains the URL/s of the repositories to be analyzed.
+
+_**example**: analytics.repositories.list=http://vegas.univ-tlse3.fr:8080/oaitarget/OAIHandler, http://www.rural-observatory.eu/RIHandler_
