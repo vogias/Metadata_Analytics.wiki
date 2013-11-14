@@ -74,6 +74,7 @@ This parameter is used to define the class that handles the various inputs.The p
 >analytics.mdstore.path
 
 This parameter is used only for filesystem input and it defines the path where the metadata are located
+
 _**Tip**_ : for Windows use \\\ instead of \
 
 >repositories.analyze=*
