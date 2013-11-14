@@ -133,6 +133,10 @@ This property is used to toggle on/off federation based analysis.The possible va
 * true
 * false
 
+Configuration samples for:
+* [Filesystem based analysis](https://pithos.okeanos.grnet.gr/public/kHr112Chb0y6IefEDIFnx4)
+* [OAI-PMH based analysis](https://pithos.okeanos.grnet.gr/public/1qh5L70UWQIxctAd8zMY74)
+
 ## Run it
 
 Depending on the operating system of your machine open cmd (for Windows) a bash command program(for linux),change to directory where Metadata_Analytics.jar is located and enter the following:
