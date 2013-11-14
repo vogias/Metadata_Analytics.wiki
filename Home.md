@@ -47,7 +47,9 @@ It supports statistical analysis over:
    3. Dimensions.
    4. Entropy.
 * For attribute based analysis:
-   1. Frequency.
+ 
+  1. Frequency.
+
 * For specific element analysis:
    1.Frequency.
 * For general statistical analysis:
