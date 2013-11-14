@@ -50,7 +50,7 @@ It supports statistical analysis over:
   1. Frequency.
 * For specific element analysis:
   1. Frequency.
-* For general statistical analysis:
+* For general statistical analysis(repository,federation):
    1. Number of records analyzed.
    2. Average file size.
    3. Approximate Storage requirements(bytes).
