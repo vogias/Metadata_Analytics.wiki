@@ -107,3 +107,15 @@ _**example**: analytics.repositories.list=http://vegas.univ-tlse3.fr:8080/oaitar
 This property is used only for OAI-PMH based analysis.If there is only one value as input, then this value will be used as a prefix for all the repositories defined in the analytics.repositories.list property.If the input number is equal to the number of repositories defined on the analytics.repositories.list then the first repo is coupled with the first prefix value etc.
 
 _**example**: analytics.repositories.metadataFormat=lom,dc_
+
+>analytics.storage
+
+This propertu is used for defining the class that will handler the results output.Currently the only option supported is:
+
+* analytics.storage.store2csv
+
+>analytics.mdstore.data.handler
+
+This property is used for defining the way that the metadata will be parsed. Currently the only option supported is for XML parsing the following:
+
+* analytics.analyzer.handlers.XMLHandler
