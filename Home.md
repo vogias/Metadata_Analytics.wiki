@@ -146,3 +146,19 @@ Depending on the operating system of your machine open cmd (for Windows) a bash 
 **_Tip_**: For large numbers of XML files on the command above you should add the argument Xmx and define the maximum size of heap size that should be used by the java virtual machine like this:
 > java -Xmx4096m -jar Metadata_Analytics.jar
 ***
+
+## Results
+
+Some results samples for:
+
+* Repository based analysis:
+
+1. [Attribute based analysis](https://pithos.okeanos.grnet.gr/public/gMnCe3El2ZW5OrPbtnrDe5)
+2. [Elementa analysis](https://pithos.okeanos.grnet.gr/public/f8ZakV6vhk7MU7b42W6Rk5)
+3. [General repository info](https://pithos.okeanos.grnet.gr/public/1A6R4AnslNMB6FeAiD6fY1)
+
+* Federation based analysis:
+
+1. [Attribute based analysis](https://pithos.okeanos.grnet.gr/public/I1XJN0P8KvrIpeMqTnPqD)
+2. [Element analysis](https://pithos.okeanos.grnet.gr/public/ry7ZZ7QKcU76mw2Z4pOYQ1)
+3. [General Federation info](https://pithos.okeanos.grnet.gr/public/GmPX6mackOxT2wGaLL3WF4)
