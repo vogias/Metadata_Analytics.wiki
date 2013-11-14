@@ -33,7 +33,7 @@ It supports statistical analysis over:
 * Specific element analysis.
 * General repository analysis.
 
-* Federation:
+**Federation**:
 
 * All Record elements.
 * Record element attributes.
@@ -46,5 +46,11 @@ It supports statistical analysis over:
    2. Completeness.
    3. Dimensions.
    4. Entropy.
-
-
+* For attribute based analysis:
+   1. Frequency.
+* For specific element analysis:
+   1.Frequency.
+* For general statistical analysis:
+   1. Number of records analyzed.
+   2. Average file size.
+   3. Approximate Storage requirements(bytes).
