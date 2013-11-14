@@ -89,3 +89,9 @@ Possible values are the following:
 
 * xmlHandling.FS2XMLInput
 * xmlHandling.OAI2XMLInput
+
+>analytics.initializer.class
+
+Possible values are the following:
+* initializers.FSInitializer
+* initializers.OAIInitializer
