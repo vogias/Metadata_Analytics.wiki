@@ -81,4 +81,4 @@ _**Tip**_ : for Windows use \\\ instead of \
 
 This parameter can be used for analyzing specific repositories contained in a federation folder. For analyzing all the contained repositories just the * charecter.
 
-example: repositories.analyze=REPOSITORY1,REPOSITORY2
+_example: repositories.analyze=REPOSITORY1,REPOSITORY2_
