@@ -82,3 +82,10 @@ _**Tip**_ : for Windows use \\\ instead of \
 This parameter can be used for analyzing specific repositories contained in a federation folder. For analyzing all the contained repositories just the * charecter.
 
 _**example:** repositories.analyze=REPOSITORY1,REPOSITORY2_
+
+>analytics.xmlHandler.input.class
+
+Possible values are the following:
+
+* xmlHandling.FS2XMLInput
+* xmlHandling.OAI2XMLInput
