@@ -54,3 +54,17 @@ It supports statistical analysis over:
    1. Number of records analyzed.
    2. Average file size.
    3. Approximate Storage requirements(bytes).
+
+## Configuration
+
+The configure.properties file contains all the configuration paremeters of the Metadata_Analytics.
+
+The properties contained are the following:
+
+Input parameters:
+
+For filesystem based analysis:
+
+analytics.input.data=analytics.input.FSInput
+analytics.mdstore.path=C:\\Users\\vogias\\Desktop\\COSMOS\\
+repositories.analyze=*
