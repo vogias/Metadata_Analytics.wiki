@@ -55,6 +55,8 @@ It supports statistical analysis over:
    2. Average file size.
    3. Approximate Storage requirements(bytes).
 
+***
+
 ## Configuration
 
 The configure.properties file contains all the configuration paremeters of the Metadata_Analytics.
@@ -136,6 +138,9 @@ This property is used to toggle on/off federation based analysis.The possible va
 Configuration samples for:
 * [Filesystem based analysis](https://pithos.okeanos.grnet.gr/public/kHr112Chb0y6IefEDIFnx4)
 * [OAI-PMH based analysis](https://pithos.okeanos.grnet.gr/public/1qh5L70UWQIxctAd8zMY74)
+
+
+***
 
 ## Run it
 
