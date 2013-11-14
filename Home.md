@@ -154,7 +154,7 @@ Some results samples for:
 * Repository based analysis:
 
 1. [Attribute based analysis](https://pithos.okeanos.grnet.gr/public/gMnCe3El2ZW5OrPbtnrDe5)
-2. [Elementa analysis](https://pithos.okeanos.grnet.gr/public/f8ZakV6vhk7MU7b42W6Rk5)
+2. [Element analysis](https://pithos.okeanos.grnet.gr/public/f8ZakV6vhk7MU7b42W6Rk5)
 3. [General repository info](https://pithos.okeanos.grnet.gr/public/1A6R4AnslNMB6FeAiD6fY1)
 
 * Federation based analysis:
