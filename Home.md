@@ -101,3 +101,9 @@ Possible values are the following:
 This property is used only for OAI-PMH based analysis, and it contains the URL/s of the repositories to be analyzed.
 
 _**example**: analytics.repositories.list=http://vegas.univ-tlse3.fr:8080/oaitarget/OAIHandler, http://www.rural-observatory.eu/RIHandler_
+
+>analytics.repositories.metadataFormat
+
+This property is used only for OAI-PMH based analysis.If there is only one value as input, then this value will be used as a prefix for all the repositories defined in the analytics.repositories.list property.If the input number is equal to the number of repositories defined on the analytics.repositories.list then the first repo is coupled with the first prefix value etc.
+
+_**example**: analytics.repositories.metadataFormat=oai_lom,oai_dc_
