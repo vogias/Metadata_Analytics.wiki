@@ -26,21 +26,21 @@ For filesystem located XML records analysis there is a specific folder structure
 
 It supports statistical analysis over:
 
-Repository:
+**Repository**:
 
 * All Record elements.
 * Record element attributes.
 * Specific element analysis.
 * General repository analysis.
 
-Federation:
+* Federation:
 
 * All Record elements.
 * Record element attributes.
 * Specific element analysis.
 * General federation analysis.
 
-Statistical metrics calculated:
+**Statistical metrics** calculated:
 * For element based analysis:
    1. Frequency.
    2. Completeness.
