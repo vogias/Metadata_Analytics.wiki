@@ -125,3 +125,11 @@ This property is used for defining the way that the metadata will be parsed. Cur
 This property is used for defining the elements for which you want specific analysis.The values should be expressed on XPath separated with comma.
 
 _**example:**_ _analytics.element.values=lom:lom.lom:educational.lom:context.lom:value,lom:lom.lom:educational.lom:intendedenduserrole.lom:value_
+
+>repositories.federated.analysis=false
+
+This property is used to toggle on/off federation based analysis.The possible values are:
+
+* true
+* false
+
