@@ -68,8 +68,8 @@ For filesystem based analysis:
 >analytics.input.data
 
 This parameter is used to define the class that handles the various inputs.The possible values are:
-* analytics.input.FSInput
-* analytics.input.OAITargetInput
+* analytics.input.FSInput(for FS based analysis)
+* analytics.input.OAITargetInput(for OAI-PMH based analysis)
 
 >analytics.mdstore.path
 
@@ -87,11 +87,12 @@ _**example:** repositories.analyze=REPOSITORY1,REPOSITORY2_
 
 Possible values are the following:
 
-* xmlHandling.FS2XMLInput
-* xmlHandling.OAI2XMLInput
+* xmlHandling.FS2XMLInput(for FS based analysis)
+* xmlHandling.OAI2XMLInput(for OAI-PMH based analysis)
 
 >analytics.initializer.class
 
 Possible values are the following:
-* initializers.FSInitializer
-* initializers.OAIInitializer
+* initializers.FSInitializer(for FS based analysis)
+* initializers.OAIInitializer(for OAI-PMH based analysis)
+
