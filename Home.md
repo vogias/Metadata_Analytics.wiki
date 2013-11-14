@@ -16,6 +16,6 @@ Download the most current implementation from [here](https://pithos.okeanos.grne
 ## Features
 
 Metadata_Analytics can be used for statistical analysis over XML records.
-It can analyze records residing either on **filesystem ** or through **oai-pmh** target.It is schema indepedent, meaning that it can analyze all kinds of metadata in XML format.
+It can analyze records residing either on **filesystem** or through **oai-pmh** target.It is schema indepedent, meaning that it can analyze all kinds of metadata in XML format.
 
 
