@@ -40,6 +40,11 @@ Federation:
 * Specific element analysis.
 * General federation analysis.
 
-   
-     
+Statistical metrics calculated:
+* For element based analysis:
+   1. Frequency.
+   2. Completeness.
+   3. Dimensions.
+   4. Entropy.
+
 
