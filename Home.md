@@ -119,3 +119,9 @@ This propertu is used for defining the class that will handler the results outpu
 This property is used for defining the way that the metadata will be parsed. Currently the only option supported is for XML parsing the following:
 
 * analytics.analyzer.handlers.XMLHandler
+
+>analytics.element.values
+
+This property is used for defining the elements for which you want specific analysis.The values should be expressed on XPath separated with comma.
+
+_**example:**_ _analytics.element.values=lom:lom.lom:educational.lom:context.lom:value,lom:lom.lom:educational.lom:intendedenduserrole.lom:value_
