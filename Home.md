@@ -24,7 +24,12 @@ For filesystem located XML records analysis there is a specific folder structure
 
 ![no image](https://pithos.okeanos.grnet.gr/public/NPSOWcfw8adT4CEePHVTn6)
 
+It supports statistical analysis over:
 
+* All Record elements.
+* Record element attributes.
+* Specific element analysis.
+* General repository analysis.
    
      
 
