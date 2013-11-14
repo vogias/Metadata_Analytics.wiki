@@ -22,11 +22,7 @@ The analysis results are stored in CSV formatted files residing in a folder loca
 
 For filesystem located XML records analysis there is a specific folder structure followed:
 
-Federation Folder
-
-     |-->Repository1
-
-     |-->Repository2
+![no image](https://pithos.okeanos.grnet.gr/public/NPSOWcfw8adT4CEePHVTn6)
 
 
    
