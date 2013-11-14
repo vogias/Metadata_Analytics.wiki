@@ -66,5 +66,7 @@ Input parameters:
 For filesystem based analysis:
 
 analytics.input.data=analytics.input.FSInput
+
 analytics.mdstore.path=C:\\Users\\vogias\\Desktop\\COSMOS\\
+
 repositories.analyze=*
