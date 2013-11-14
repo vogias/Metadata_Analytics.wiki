@@ -78,3 +78,7 @@ This parameter is used only for filesystem input and it defines the path where t
 _**Tip**_ : for Windows use \\\ instead of \
 
 >repositories.analyze=*
+
+This parameter can be used for analyzing specific repositories contained in a federation folder. For analyzing all the contained repositories just the * charecter.
+
+example: repositories.analyze=REPOSITORY1,REPOSITORY2
