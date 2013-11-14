@@ -49,7 +49,7 @@ It supports statistical analysis over:
 * For attribute based analysis:
   1. Frequency.
 * For specific element analysis:
-  1.Frequency.
+  1. Frequency.
 * For general statistical analysis:
    1. Number of records analyzed.
    2. Average file size.
