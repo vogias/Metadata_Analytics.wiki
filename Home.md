@@ -28,16 +28,16 @@ It supports statistical analysis over:
 
 **Repository**:
 
-* All Record elements.
+* All/Selected Record elements.
 * Record element attributes.
-* Specific element analysis.
+* Specific element vocabulary analysis.
 * General repository analysis.
 
 **Federation**:
 
-* All Record elements.
+* All/Selected Record elements.
 * Record element attributes.
-* Specific element analysis.
+* Specific element vocabulary analysis.
 * General federation analysis.
 
 **Statistical metrics** calculated:
@@ -48,7 +48,7 @@ It supports statistical analysis over:
    4. Entropy.
 * For attribute based analysis:
   1. Frequency.
-* For specific element analysis:
+* For specific element vocabulary analysis:
   1. Frequency.
 * For general statistical analysis(repository,federation):
    1. Number of records analyzed.
