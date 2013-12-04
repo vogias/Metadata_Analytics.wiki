@@ -124,9 +124,16 @@ This property is used for defining the way that the metadata will be parsed. Cur
 
 >analytics.element.values
 
-This property is used for defining the elements for which you want specific analysis.The values should be expressed on XPath separated with comma.
+This property is used for defining the elements for which you want specific analysis.The values should be expressed on XPath separated with comma.If an all elements analysis is needed use the * instead.
 
 _**example:**_ _analytics.element.values=lom:lom.lom:educational.lom:context.lom:value,lom:lom.lom:educational.lom:intendedenduserrole.lom:value_
+
+>vocabulary.element.values
+
+This property is used for defining the elements for which you want vocabulary analysis.The values should be expressed on XPath separated with comma.
+
+_**example:**_ 
+vocabulary.element.values =lom:lom.lom:educational.lom:interactivityType.lom:value
 
 >repositories.federated.analysis=false
 
@@ -136,9 +143,8 @@ This property is used to toggle on/off federation based analysis.The possible va
 * false
 
 Configuration samples for:
-* [Filesystem based analysis](https://pithos.okeanos.grnet.gr/public/kHr112Chb0y6IefEDIFnx4)
-* [OAI-PMH based analysis](https://pithos.okeanos.grnet.gr/public/1qh5L70UWQIxctAd8zMY74)
-
+* [Filesystem based analysis](https://pithos.okeanos.grnet.gr/public/c8P6K1sNKwVqWEl78JXol2)
+* [OAI-PMH based analysis](https://pithos.okeanos.grnet.gr/public/DHYYj74I7wqT2YyYDEuRU)
 
 ***
 
