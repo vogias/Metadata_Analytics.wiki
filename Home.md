@@ -22,7 +22,7 @@ The analysis results are stored in CSV formatted files residing in a folder loca
 
 For filesystem located XML records analysis there is a specific folder structure followed:
 
-![no image](https://pithos.okeanos.grnet.gr/public/NPSOWcfw8adT4CEePHVTn6)
+![no image](https://pithos.okeanos.grnet.gr/public/Adtg6hPmE4DevwPsgfGFr)
 
 It supports statistical analysis over:
 
