@@ -10,7 +10,7 @@ Metadata_Analytics is a java based statistical analyzer for metadata repositorie
 ## Requirements
 The latest jdk should be installed from [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
-Download the most current implementation from [here](https://pithos.okeanos.grnet.gr/public/ja2ry3tYIFMrWDqYYcvIz)
+Download the most current implementation from [here](https://pithos.okeanos.grnet.gr/public/0Jh2O0wQe4K4gBqEKQeJw7)
 ***
 
 ## Features
