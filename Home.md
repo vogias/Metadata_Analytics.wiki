@@ -176,3 +176,6 @@ Some results samples for:
   2. [Element analysis](https://pithos.okeanos.grnet.gr/public/ry7ZZ7QKcU76mw2Z4pOYQ1)
   3. [Element Vocabulary analysis](https://pithos.okeanos.grnet.gr/public/5c8xziKQwDthXHwWT4fMz3)
   4. [General Federation info](https://pithos.okeanos.grnet.gr/public/GmPX6mackOxT2wGaLL3WF4)
+
+* References
+https://sites.google.com/site/globemetadata/home
