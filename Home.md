@@ -126,7 +126,7 @@ This property is used for defining the way that the metadata will be parsed. Cur
 
 This property is used for defining the elements for which you want specific analysis.The values should be expressed on XPath separated with comma.If an all elements analysis is needed use the * instead.
 
-_**example:**_ _analytics.element.values=lom:lom.lom:educational.lom:context.lom:value,lom:lom.lom:educational.lom:intendedenduserrole.lom:value_
+_**example:**_ _analytics.element.values=lom.educational.context.value,lom.educational.intendedenduserrole.value_
 
 >vocabulary.element.values
 
