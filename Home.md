@@ -148,10 +148,13 @@ This property is used to toggle on/off federation based analysis.The possible va
 Toggle filtering on or off.
 
 >analytics.filtering.xpath.expression= xpath expression
+
 Input the XPath expression for the filtering mechanism if enabled.
 
 _**example:**_ 
+
 vocabulary.element.values =/lom/classification/purpose/value[text()='discipline']
+
 **_Info_**: you dont need to define namespace here.
 
 Configuration samples for:
