@@ -16,7 +16,7 @@ Download the most current implementation from [here](https://pithos.okeanos.grne
 ## Features
 
 Metadata_Analytics can be used for statistical analysis over XML records.
-It can analyze records residing either on **filesystem** or through **oai-pmh** target.It is schema indepedent, meaning that it can analyze all kinds of metadata in XML format.
+It can analyze records residing either on **filesystem** or through **oai-pmh** target.It is schema indepedent, meaning that it can analyze all kinds of metadata in XML format.Furthermore, you can filter the XML records before analyzing by using XPath expressions.
 
 The analysis results are stored in CSV formatted files residing in a folder located at the path where the metadata analytics jar is located named **Analysis_Results** .
 
@@ -142,6 +142,17 @@ This property is used to toggle on/off federation based analysis.The possible va
 
 * true
 * false
+
+>analytics.filtering=true
+
+Toggle filtering on or off.
+
+>analytics.filtering.xpath.expression= xpath expression
+Input the XPath expression for the filtering mechanism if enabled.
+
+_**example:**_ 
+vocabulary.element.values =/lom/classification/purpose/value[text()='discipline']
+**_Info_**: you dont need to define namespace here.
 
 Configuration samples for:
 * [Filesystem based analysis](https://pithos.okeanos.grnet.gr/public/c8P6K1sNKwVqWEl78JXol2)
