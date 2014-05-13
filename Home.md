@@ -133,8 +133,10 @@ _**example:**_ _analytics.element.values=lom.educational.context.value,lom.educa
 
 This property is used for defining the elements for which you want vocabulary analysis.The values should be expressed on XPath separated with comma.
 *No namespace declaration is needed here although it might be used in the respective records.
-_**example:**
-vocabulary.element.values =lom.educational.interactivityType.value_
+
+_**example:**_
+
+vocabulary.element.values =lom.educational.interactivityType.value
 
 >repositories.federated.analysis=false
 
@@ -151,9 +153,9 @@ Toggle filtering on or off.
 
 Input the XPath expression for the filtering mechanism if enabled.
 
-_**example:**
+_**example:**_
 
-vocabulary.element.values =/lom/classification/purpose/value[text()='discipline']_
+vocabulary.element.values =/lom/classification/purpose/value[text()='discipline']
 
 **_Info_**: you dont need to define namespace here.
 
