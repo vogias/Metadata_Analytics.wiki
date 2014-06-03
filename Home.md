@@ -45,7 +45,8 @@ It supports statistical analysis over:
    1. Frequency.
    2. Completeness.
    3. Dimensions.
-   4. Entropy.
+   4. Importance 
+   5. Entropy.
 * For attribute based analysis:
   1. Frequency.
 * For specific element vocabulary analysis:
@@ -53,7 +54,9 @@ It supports statistical analysis over:
 * For general statistical analysis(repository,federation):
    1. Number of records analyzed.
    2. Average file size.
-   3. Approximate Storage requirements(bytes).
+   3. Informativess.
+   4. Approximate Storage requirements(bytes).
+   5. Schema
 
 ***
 
